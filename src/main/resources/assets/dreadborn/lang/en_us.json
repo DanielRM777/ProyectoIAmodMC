@@ -1,0 +1,17 @@
+{
+  "itemGroup.dreadborn": "Dreadborn",
+  "block.dreadborn.example_block": "Dreadborn Stone Block",
+  "item.dreadborn.example_item": "Dreadborn Snack",
+  "item.dreadborn.dreadborn_spawn_egg": "Foki Spawn Egg",
+
+  "dreadborn.configuration.title": "Dreadborn Configuration",
+  "dreadborn.configuration.section.dreadborn.common.toml": "Dreadborn Configuration",
+  "dreadborn.configuration.section.dreadborn.common.toml.title": "Dreadborn Configuration",
+  "dreadborn.configuration.defaultBehaviorMode": "Default Behavior Mode",
+  "dreadborn.configuration.alliedScoreThreshold": "Allied Score Threshold",
+  "dreadborn.configuration.hostileScoreThreshold": "Hostile Score Threshold",
+  "dreadborn.configuration.items": "Item List",
+  "dreadborn.configuration.logDirtBlock": "Log Dirt Block",
+  "dreadborn.configuration.magicNumberIntroduction": "Magic Number Text",
+  "dreadborn.configuration.magicNumber": "Magic Number"
+}

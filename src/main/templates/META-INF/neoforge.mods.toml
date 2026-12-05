@@ -46,7 +46,10 @@ displayName="${mod_name}" #mandatory
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Dreadborn is an intelligent horror entity that observes,
+evaluates and adapts its behavior according to the player's actions.
+It can become an ally, remain neutral or turn hostile depending
+on its evaluation of the player's behavior.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
