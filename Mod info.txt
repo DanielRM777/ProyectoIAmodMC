@@ -1,0 +1,20 @@
+Foki y Dreadborn
+Foki empieza neutral con una puntuación de relación entre -100 y +100. La barra muestra la puntuación y su estado.
+
+Al aparecer: se acerca al jugador, lo saluda una vez y guarda que ya lo hizo. Si el jugador vuelve a entrar y Foki está cerca, le da la bienvenida.
+
+Acciones: alimentar animales y derrotar monstruos puede subir la puntuación. Lastimar o matar criaturas pacíficas la baja. Atacar monstruos hostiles, como slimes, no debería penalizar.
+
+Desde -70: Foki se acerca, mira al jugador y le pide repetidamente que no sea malo.
+
+En -100: comienza una transformación de unos diez segundos, con humo y un rayo visual. Cambia a su skin oscura, su nombre pasa a Dreadborn y empieza a acechar.
+
+En forma hostil: tiene más vida, suelta lo que lleva en las manos y persigue al jugador incluso después de que reaparezca. El primer golpe hace poco daño y aplica ceguera; después hace más daño. También puede invocar zombies, esquivar flechas, teletransportarse cerca, usar árboles como punto de observación y reproducir sonidos para confundir.
+
+Al llegar a +70: es amigable. En +100: es aliado; sigue al jugador, ayuda contra monstruos que lo atacan y acepta armas y armadura. Al reemplazarle equipo, agradece y deja caer la pieza anterior.
+
+Orden de quedarse: siendo aliado, agáchate y haz clic derecho con la mano vacía para que se quede en esa zona o vuelva a seguirte.
+
+Pedir objetos: cerca de un Foki aliado, puede pedir ayuda por el chat. Escribe un ID como minecraft:torch para recibir una unidad.
+
+Invocación: /summon dreadborn:dreadborn o con el huevo blanco y celeste.
